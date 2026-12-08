@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>UidUid 點數／遊戲儲值｜100%正品購入</title>
+  <meta name="description" content="UidUid 香港遊戲點卡、禮品卡與遊戲儲值。支援轉數快、WeChat Pay、AlipayHK、BNB Pay。確認收款後約 15 分鐘內電郵發貨。" />
+  <meta name="robots" content="noindex,nofollow" />
+  <link rel="icon" href="images/logo-uiduid.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="preview-banner">預覽站（uiduid-home-v2）· 唔會取代 uiduid.com 正式首頁</div>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="./" aria-label="UidUid 首頁">
+        <img src="images/logo-uiduid.svg" alt="UidUid" width="108" height="27" />
+        <span class="brand-text">
+          <strong>100%正品購入</strong>
+          <small>點數／遊戲儲值</small>
+        </span>
+      </a>
+      <a class="top-pay" href="#paySection" aria-label="支援付款方式">
+        <img src="images/pay-wechat.png" alt="" width="22" height="22" />
+        <img src="images/pay-alipayhk.png" alt="" width="22" height="22" />
+        <img src="images/pay-bnb.png" alt="" width="22" height="22" />
+        <img src="images/pay-fps.png" alt="" width="22" height="22" />
+      </a>
+      <button type="button" class="menu-btn" id="menuToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="選單">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="快速分類">
+      <a href="#newSection" data-filter="">全部商品</a>
+      <a href="#newSection" data-filter="itunes">iTunes／Apple</a>
+      <a href="#newSection" data-filter="steam">Steam</a>
+      <a href="#newSection" data-filter="psn">PlayStation</a>
+      <a href="#newSection" data-filter="nintendo">Nintendo</a>
+      <a href="#whySection">為什麼選擇我們</a>
+      <a href="#paySection">付款方式</a>
+      <a href="#faqMini">常見問題</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="wrap hero-panel">
+      <p class="hero-kicker">港幣結算 · 電郵發貨</p>
+      <h1>UidUid<br /><span>年末點卡季</span></h1>
+      <p class="hero-sub">點數、禮品卡與遊戲儲值一次選購 · 助力你嘅遊戲進度</p>
+      <div class="hero-pills">
+        <div class="hero-pill pill-a"><strong>即買即發</strong><span>核實後約 15 分寄送</span></div>
+        <div class="hero-pill pill-b"><strong>港幣報價</strong><span>FPS／微信／AlipayHK</span></div>
+        <div class="hero-pill pill-c"><strong>正品購入</strong><span>獨立零售 · 清晰條款</span></div>
+      </div>
+      <p class="hero-date">全年服務 · UTC+8</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="store-badge">7×24 小時 課金商店</div>
+
+    <form class="search-box" id="searchForm" role="search">
+      <span class="search-ico" aria-hidden="true">🔍</span>
+      <input id="searchInput" type="search" placeholder="搜尋：iTunes、Steam、PSN、Nintendo…" autocomplete="off" />
+      <button type="submit">搜尋</button>
+    </form>
+
+    <div class="platform-row" aria-label="熱門平台">
+      <button type="button" class="plat" data-filter="google">Google Play</button>
+      <button type="button" class="plat" data-filter="apple itunes">App Store</button>
+      <button type="button" class="plat" data-filter="steam">STEAM</button>
+      <button type="button" class="plat" data-filter="psn">PlayStation</button>
+      <button type="button" class="plat" data-filter="nintendo">Nintendo</button>
+      <button type="button" class="plat" data-filter="mycard">MyCard</button>
+    </div>
+
+    <div class="promo-duo">
+      <a class="promo promo-dark" href="https://uiduid.com/wow-game-time.html" target="_blank" rel="noopener">
+        <span class="promo-tag">精選</span>
+        <strong>《魔獸世界：永恆》</strong>
+        <em>60 天遊戲時間 · 美服／歐服</em>
+        <span class="promo-go">前往購買 →</span>
+      </a>
+      <a class="promo promo-light" href="https://itunesjp.uiduid.com/" target="_blank" rel="noopener">
+        <span class="promo-tag">日本區</span>
+        <strong>日本 iTunes Gift Card</strong>
+        <em>100円 HK$9 起 · 至 10000円 HK$533</em>
+        <span class="promo-go">查看面額 →</span>
+      </a>
+    </div>
+  </div>
+
+  <section class="section" id="newSection">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span class="badge-new">新品推薦</span></h2>
+        <a class="all-link" href="#newSection">全部（<span id="productCount">0</span>）›</a>
+      </div>
+      <p class="results-meta" id="resultsMeta"></p>
+      <div class="product-grid" id="productGrid"></div>
+      <div class="empty-state" id="emptyState">找不到商品，請換關鍵字。</div>
+    </div>
+  </section>
+
+  <section class="section news-section">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="news-title">新聞資訊</h2>
+      </div>
+      <div class="news-grid">
+        <a class="news-card" href="https://uiduid.com/wow-game-time.html" target="_blank" rel="noopener">
+          <div class="news-art art-wow"></div>
+          <div class="news-body">
+            <h3>《魔獸世界：永恆》60 天遊戲時間上架</h3>
+            <p>美服／歐服可選，港幣購買，電郵發貨。</p>
+            <span class="news-meta">商品更新</span>
+          </div>
+        </a>
+        <a class="news-card" href="https://itunesjp.uiduid.com/" target="_blank" rel="noopener">
+          <div class="news-art art-itunes"></div>
+          <div class="news-body">
+            <h3>日本 iTunes 面額齊全</h3>
+            <p>100円至 10000円，確認收款後約 15 分鐘內寄送序號。</p>
+            <span class="news-meta">點卡指南</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="whySection">
+    <div class="wrap">
+      <h2 class="center-title">為什麼選擇我們？</h2>
+      <div class="why-grid">
+        <article class="why-card">
+          <div class="why-ico">🛡️</div>
+          <h3>100% 交易安全</h3>
+          <p>正規渠道貨源，付款資料只用於核實訂單；條款清晰，獨立零售說明完備。</p>
+        </article>
+        <article class="why-card">
+          <div class="why-ico">🎧</div>
+          <h3>24/7 客戶服務</h3>
+          <p>WhatsApp、電郵、微信可查單。WhatsApp +852 9209 9527 · 電郵 cs@3388.hk · 微信 hogame。</p>
+        </article>
+        <article class="why-card">
+          <div class="why-ico">⚡</div>
+          <h3>即買即發</h3>
+          <p>客服確認收款後，一般於 15 分鐘內電郵寄送序號／儲值資訊。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="paySection">
+    <div class="wrap">
+      <p class="pay-note">確認收款後電郵寄送序號。</p>
+      <h2 class="center-title" id="footerPayments">支援付款方式</h2>
+      <div class="pay-grid">
+        <div class="pay-card"><img src="images/pay-fps.png" alt="" width="44" height="44" /><span>轉數快 FPS</span></div>
+        <div class="pay-card"><img src="images/pay-wechat.png" alt="" width="44" height="44" /><span>WeChat Pay</span></div>
+        <div class="pay-card"><img src="images/pay-alipayhk.png" alt="" width="44" height="44" /><span>AlipayHK</span></div>
+        <div class="pay-card"><img src="images/pay-bnb.png" alt="" width="44" height="44" /><span>BNB Pay</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section faq-mini" id="faqMini">
+    <div class="wrap">
+      <h2 class="center-title">常見問題</h2>
+      <div class="faq-mini-grid">
+        <article>
+          <h3>點樣落單？</h3>
+          <p>揀商品頁完成付款（FPS／WeChat Pay／AlipayHK／BNB Pay），客服核實後電郵發貨。</p>
+        </article>
+        <article>
+          <h3>可唔可以退款？</h3>
+          <p>虛擬商品一經發出，除銷售條款另有訂明外，一般不設退款。</p>
+        </article>
+        <article>
+          <h3>點聯絡？</h3>
+          <p>WhatsApp +852 9209 9527 · cs@3388.hk · 微信 hogame</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-bar">
+      <nav class="footer-links wrap" aria-label="條款">
+        <a href="https://uiduid.com/terms.html" target="_blank" rel="noopener">使用規範</a>
+        <a href="https://uiduid.com/privacy.html" target="_blank" rel="noopener">隱私權政策</a>
+        <a href="mailto:cs@3388.hk?subject=詢問事項">詢問事項</a>
+        <a href="#faqMini">常見問題</a>
+      </nav>
+    </div>
+    <div class="footer-copy wrap">
+      <p>本服務為獨立銷售，非 Apple 官方。Apple、App Store、iTunes 為 Apple Inc. 的商標。其他遊戲／平台名稱僅作商品識別用途。</p>
+      <p>© 2026 100%正品購入 · 由 HOGAME ONLINE ENTERTAINMENT LIMITED 運營</p>
+    </div>
+  </footer>
+
+  <script src="js/catalog.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+    Tawk_API.customStyle={visibility:{desktop:{position:'bl',xOffset:'16px',yOffset:'90px'},mobile:{position:'bl',xOffset:'12px',yOffset:'170px'}}};
+    (function(){
+      var s1=document.createElement('script'),s0=document.getElementsByTagName('script')[0];
+      s1.async=true;s1.src='https://embed.tawk.to/5e145a9527773e0d832c3ff6/default';
+      s1.charset='UTF-8';s1.setAttribute('crossorigin','*');
+      s0.parentNode.insertBefore(s1,s0);
+    })();
+  </script>
+</body>
+</html>
